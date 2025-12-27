@@ -1,0 +1,118 @@
+.body {
+  margin-top: 50px;
+  padding-bottom: 300px;
+  width: 100%;
+  min-height: calc(100vh - 70px);
+  background: linear-gradient(to bottom, black, red);
+  overflow-x: hidden;
+  color: white;
+  font-family: 'Helvetica', 'Arial', sans-serif;
+}
+
+
+
+
+.body-content {
+  max-width: 1200px;
+  margin:  0 auto;
+  padding: 50px;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.intro h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.intro p {
+  font-size: 1.2rem;
+  color: white;
+}
+
+.movies h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+
+.movie-container {
+  width: 100%;
+  overflow-x: auto;   
+}
+
+.movie-cards {
+  display: flex;
+  gap: 20px;
+  padding: 10px 5px 20px;
+  max-width: 100%;
+  scrollbar-width: thin;
+  scrollbar-color: #ccc transparent;
+}
+
+
+.movie-cards::-webkit-scrollbar {
+  height: 8px;
+}
+
+.movie-cards::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.movie-cards::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+
+.card {
+  width: 250px;
+  height: 300px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  flex-shrink: 0;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 768px) {
+  .intro h2 {
+    font-size: 1.8rem;
+  }
+
+  .intro p {
+    font-size: 1.1rem;
+  }
+
+  .card {
+    min-width: 200px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 600px) {
+  .intro h2 {
+    font-size: 1.5rem;
+  }
+
+  .intro p {
+    font-size: 1rem;
+  }
+
+  .card {
+    min-width: 200px;
+    height: 300px;
+  }
+}

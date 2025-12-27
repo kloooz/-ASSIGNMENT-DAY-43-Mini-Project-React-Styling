@@ -1,0 +1,1 @@
+Props sudah ada dibagian pilih bahasa, tampilan default adalah menggunakan bahasa indonesia, jika ingin diubah ke bahasa inggris bisa diubah dengan klik button pilih bahasa ada difooter
